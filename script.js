@@ -15,11 +15,21 @@ let computerWins = 0;
 // fucntion that plays the game 
 function playRound(playerChoice) {
 
-    document.body.classList.add(
+    document.body.classList.remove(
     "bea-started",
     "clairo-started",
     "pink-started"
 );
+
+if (playerChoice === "bea") {
+    document.body.classList.add("bea-started");
+} 
+else if (playerChoice === "clairo") {
+    document.body.classList.add("clairo-started");
+} 
+else {
+    document.body.classList.add("pink-started");
+
 
 
 document.body.classList.add("bea-started");
@@ -53,39 +63,26 @@ document.body.classList.add("bea-started");
     
 
 if (playerChoice === computerChoice) {
-    console.log("It's a tie!")
-    playerWins++;
+    console.log("It's a tie!");
 } else if (playerChoice === "bea" && computerChoice === "clairo") {
     console.log("Player wins!");
-    playerWins+;
+    playerWins++;
 } else if (playerChoice === "clairo" && computerChoice === "bea") {
     console.log("Computer wins!");
-    computerWins+;
+    computerWins++;
 } else if (playerChoice === "clairo" && computerChoice === "pink") {
     console.log("Player wins!");
-    playerWins+;
+    playerWins++;
 } else if (playerChoice === "pink" && computerChoice === "clairo") {
     console.log("Computer wins!");
-    computerWins+;
+    computerWins++;
 } else if (playerChoice === "pink" && computerChoice === "bea") {
     console.log("Player wins!");
-    playerWins+;
+    playerWins++;
 } else if (playerChoice === "bea" && computerChoice === "pink") {
     console.log("Computer wins!");
-    computerWins+;
+    computerWins++;
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 }
