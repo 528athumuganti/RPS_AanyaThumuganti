@@ -51,21 +51,47 @@ document.body.classList.add("bea-started");
 
     document.body.classList.remove("bea-start", "clairo-start", "pink-start");
     
-}
-
-const winner = "tie";
 
 if (playerChoice === computerChoice) {
- 2       console.log("It's a tie!");
- 3   } else if (playerChoice === "bea" && computerChoice === "clairo") {
- 4       console.log("Player wins!");
- 5   } else if (playerChoice === "clairo" && computerChoice === "bea") {
- 6       console.log("Computer wins!");
- 7   } else if (playerChoice === "clairo" && computerChoice === "pink") {
-        console.log("Player wins!");
-    } else if (playerChoice === "pink" && computerChoice === "clairo") {
-        console.log("Computer wins!");
-    }
+    console.log("It's a tie!")
+    playerWins++;
+} else if (playerChoice === "bea" && computerChoice === "clairo") {
+    console.log("Player wins!");
+    playerWins+;
+} else if (playerChoice === "clairo" && computerChoice === "bea") {
+    console.log("Computer wins!");
+    computerWins+;
+} else if (playerChoice === "clairo" && computerChoice === "pink") {
+    console.log("Player wins!");
+    playerWins+;
+} else if (playerChoice === "pink" && computerChoice === "clairo") {
+    console.log("Computer wins!");
+    computerWins+;
+} else if (playerChoice === "pink" && computerChoice === "bea") {
+    console.log("Player wins!");
+    playerWins+;
+} else if (playerChoice === "bea" && computerChoice === "pink") {
+    console.log("Computer wins!");
+    computerWins+;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
 
 
 
