@@ -15,25 +15,20 @@ let computerWins = 0;
 // fucntion that plays the game 
 function playRound(playerChoice) {
 
-    document.body.classList.remove(
+    document.body.classList.add(
     "bea-started",
     "clairo-started",
     "pink-started"
 );
 
-if (playerChoice === "bea") {
-    document.body.classList.add("bea-started");
-} 
-else if (playerChoice === "clairo") {
-    document.body.classList.add("clairo-started");
-} 
-else {
-    document.body.classList.add("pink-started");
-}
+
+document.body.classList.add("bea-started");
+
 
     console.log("Player picked: " + playerChoice);
     // GET THE COMPUTERS CHOICE 
     
+
     // You multiply Math.random by the range that you want + makes random number chosen number
     let randomNumber = Math.floor(Math.random() * 3);
     let computerChoice;
@@ -56,22 +51,11 @@ else {
 
     document.body.classList.remove("bea-start", "clairo-start", "pink-start");
     
-    if (playerChoice === "bea") {
-        document.body.classList.add("bea-start");
-    } else if (playerChoice === "clairo") {
-        document.body.classList.add("clairo-start");
-    } else {
-        document.body.classList.add("pink-start");
-    }
-
-
-
-
-
-
-
 }
 
+function toggleTheme() {
+    document.body.classList.toggle("bea-started");
+}
 
 
 
