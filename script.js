@@ -96,7 +96,7 @@ document.getElementById("computerScore").textContent = computerWins;
 
 
 
-// CHECK IF SOMEONE WON THE SERIES
+// THIS IS TO CHECK IF SOMEONE WON THE SERIES
 
 if (playerWins === 2) {
     document.getElementById("winBanner").classList.remove("d-none");
@@ -106,18 +106,6 @@ if (playerWins === 2) {
     document.getElementById("winBanner").classList.remove("d-none");
     document.getElementById("winMessage").textContent = "Computer wins the series!";
 }
-
-
-
-
-
-}
-
-    
-
-}
-
-
 
 document.getElementById("resetBtn").addEventListener("click", function() {
 
@@ -146,6 +134,20 @@ document.getElementById("resetBtn").addEventListener("click", function() {
     // Reset round message
     document.getElementById("roundResult").textContent = "Pick an artist to start!";
 });
+
+
+
+
+
+
+
+// END OF SUPER IMPORTANT FUNCTION
+}
+
+
+
+
+
 
 
 
