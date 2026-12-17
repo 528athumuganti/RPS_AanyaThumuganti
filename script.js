@@ -12,27 +12,33 @@ document.getElementById("playerLabel").textContent = playerName;
 let playerWins = 0;
 let computerWins = 0;
 
-// fucntion that plays the game 
+
+// FUNCTION THAT PLAYS THE GAME 
 function playRound(playerChoice) {
 
-    document.body.classList.remove(
+if (playerWins === 2 || computerWins === 2) {
+    return;
+}
+
+// REMOVE PREVIOUS BACKGROUND
+document.body.classList.remove(
     "bea-started",
     "clairo-started",
     "pink-started"
 );
 
+// ADD NEW BACKGROUND
 if (playerChoice === "bea") {
     document.body.classList.add("bea-started");
-} 
-else if (playerChoice === "clairo") {
+
+} else if (playerChoice === "clairo") {
     document.body.classList.add("clairo-started");
-} 
-else {
+
+} else if (playerChoice === "pink") {
     document.body.classList.add("pink-started");
+}
 
 
-
-document.body.classList.add("bea-started");
 
 
     console.log("Player picked: " + playerChoice);
@@ -44,7 +50,7 @@ document.body.classList.add("bea-started");
     let computerChoice;
 
     if (randomNumber === 0){
-        computerChoice = "bea";
+        computerChoice =  "bea";
     } else if (randomNumber === 1) {
         computerChoice = "clairo";
     } else {
@@ -84,12 +90,62 @@ if (playerChoice === computerChoice) {
     computerWins++;
 }
 
+document.getElementById("playerScore").textContent = playerWins;
 
+document.getElementById("computerScore").textContent = computerWins;
+
+
+
+// CHECK IF SOMEONE WON THE SERIES
+
+if (playerWins === 2) {
+    document.getElementById("winBanner").classList.remove("d-none");
+    document.getElementById("winMessage").textContent = playerName + " wins the series!";
+
+} else if (computerWins === 2) {
+    document.getElementById("winBanner").classList.remove("d-none");
+    document.getElementById("winMessage").textContent = "Computer wins the series!";
 }
 
 
 
 
+
+}
+
+    
+
+}
+
+
+
+document.getElementById("resetBtn").addEventListener("click", function() {
+
+    // THIS ACTUALLY MAKES THE SCORING SHOW UP
+    playerWins = 0;
+    computerWins = 0;
+
+    // UPDATES SCORES
+    document.getElementById("playerScore").textContent = 0;
+    document.getElementById("computerScore").textContent = 0;
+
+    // THIS HIDES THE WINNING BANNER
+    document.getElementById("winBanner").classList.add("d-none");
+
+    // RESETS IMAGES
+    document.getElementById("playerImg").src = "mystery.png";
+    document.getElementById("computerImg").src = "mystery.png";
+
+    // RESETS BACKGROUND 
+    document.body.classList.remove(
+        "bea-started",
+        "clairo-started",
+        "pink-started"
+    );
+
+    // Reset round message
+    document.getElementById("roundResult").textContent = "Pick an artist to start!";
+});
 
 
 
