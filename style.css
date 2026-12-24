@@ -125,16 +125,8 @@ body {
 
 /* CHANGES */
 
-.picture:hover {
-height:500px;
 
-
-}
-
-
-
-
-.bea-started {
+/* .bea-started {
     background-image: url('wormBackground.png');
     background-repeat: no-repeat;
     background-size: cover;
@@ -152,7 +144,195 @@ height:500px;
     background-color: #59431D;
     color: white;
     border: 3px solid #E9B51C;
+} */
+
+
+
+/* =================================
+   BEABADOOBEE THEME
+================================= */
+
+body.bea-started {
+    background-color: #202127;
+    background-image: url("wormBackground.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #F5C52E;
+    font-family: Georgia, serif;
+    min-height: 100vh;
 }
+
+/* NAVBAR */
+
+.bea-started .site-nav {
+    background: transparent;
+    padding: 20px;
+}
+
+.bea-started .navbar-brand {
+    color: #F5C52E;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+}
+
+/* HEADER */
+
+.bea-started .hero {
+    background: transparent;
+    border-bottom: 3px solid #A17A42;
+    padding: 35px 0 65px;
+}
+
+.bea-started .hero h1 {
+    color: #F5B51B;
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.bea-started .hero .lead {
+    color: #F5B51B;
+    font-family: Georgia, serif;
+    font-size: 1.8rem;
+}
+
+/* SCORE BOXES */
+
+.bea-started .score-box {
+    background: transparent;
+    border: 3px solid #E8B91F;
+    border-radius: 0;
+    padding: 20px;
+    box-shadow: none;
+}
+
+.bea-started .score-label {
+    color: #F5C52E;
+    font-family: Georgia, serif;
+}
+
+.bea-started .score-number {
+    color: #F5C52E;
+    font-family: Georgia, serif;
+}
+
+/* IMAGE CARDS */
+
+
+.bea-started .choice-card img {
+    width: 100%;
+    max-width: none;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+.bea-started .choice-card {
+    background: transparent;
+    border: 4px solid #E8B91F;
+    border-radius: 0;
+    padding: 5px;
+    box-shadow: none;
+}
+
+.bea-started .choice-card h2 {
+    color: #F5C52E;
+    font-family: Georgia, serif;
+}
+
+/* .bea-started .choice-card img {
+    width: 100%;
+    max-width: 330px;
+    height: 310px;
+    object-fit: contain;
+} */
+
+/* VS */
+
+.bea-started .vs {
+    color: #F5B51B;
+    font-family: Georgia, serif;
+    font-size: 3rem;
+}
+
+/* RESULT MESSAGE */
+
+.bea-started .round-result {
+    color: #F5C52E;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+}
+
+/* ARTIST BUTTONS */
+
+.bea-started .btn-choice {
+    background-color: #51401D;
+    color: white;
+    border: 3px solid #E8B91F;
+    border-radius: 22px;
+    padding: 20px 12px;
+
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+
+    transition: 0.25s;
+}
+
+.bea-started #rockBtn {
+    background-color: #A17A42;
+}
+
+.bea-started #paperBtn {
+    background-color: #51401D;
+}
+
+.bea-started #scissorsBtn {
+    background-color: #78352F;
+}
+
+.bea-started .btn-choice:hover {
+    filter: brightness(1.2);
+    transform: translateY(-3px);
+    color: white;
+}
+
+/* WIN BANNER */
+
+.bea-started .win-banner {
+    background: rgba(32, 33, 39, 0.9);
+    border: 3px solid #E8B91F;
+    border-radius: 12px;
+    color: #F5C52E;
+}
+
+/* RESET BUTTON */
+
+.bea-started .btn-reset {
+    background-color: #A17A42;
+    color: white;
+    border: 2px solid #E8B91F;
+    font-family: Georgia, serif;
+}
+
+/* FOOTER */
+
+.bea-started .site-footer {
+    color: #F5C52E;
+    font-family: Georgia, serif;
+}
+
+
+
+
+
+
+
+
 
 
 /* CLAIRO */
@@ -178,29 +358,417 @@ height:500px;
 
 
 
-
-
-
-
-
-
-
-
-
-
-/* PINKPANTHERESS */
-.pink-started {
-    background-image: url("pinkBackground.png");
+body.pink-started {
+    background-color: #3b0e11;
+    background-image: url("pinkBackground.png"); /* Keeping background image reference, with fallback/dark red theme */
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     background-attachment: fixed;
+
+    color: #f7e6c4; /* Cream / pale yellowish-gold text */
+    font-family: "Georgia", serif;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.pink-started .site-nav {
+    background: transparent;
+    padding: 20px;
+}
+
+.pink-started .navbar-brand {
+    color: #f7e6c4;
+    font-family: "Georgia", serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+/* HEADER / HERO */
+
+.pink-started .hero {
+    background: transparent;
+    border-bottom: 2px dashed rgba(247, 230, 196, 0.3);
+    padding: 35px 0 45px;
+    text-align: center;
+}
+
+.pink-started .hero h1 {
+    color: #f7e6c4;
+    font-family: "Georgia", serif;
+    font-size: 3.2rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* First to win 2 rounds takes the series */
+.pink-started .hero .lead {
+    color: #f7e6c4;
+    font-family: "Georgia", serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    opacity: 0.9;
+    margin-top: 5px;
+}
+
+/* SCORE BOXES (The rounded dark maroon score/status capsules) */
+
+/* SCORE BOXES */
+
+.pink-started .score-box {
+    background-color: #270b0e;
+    border: 3px solid #94322c;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.pink-started .score-label {
+    color: #f7e6c4;
+    font-family: Georgia, serif;
+}
+
+.pink-started .score-number {
+    color: #f7e6c4;
+    font-family: Georgia, serif;
 }
 
 
 
 
+/* IMAGE CARDS */
+
+.pink-started .choice-card {
+    background-color: #2e1114;
+    border: 3px solid #dfb969; /* Hand-drawn golden/tan double-lined feel */
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    transition: transform 0.2s ease;
+}
+
+.pink-started .choice-card img {
+    width: 100%;
+    max-width: none;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+    border: 1px solid rgba(223, 185, 105, 0.4);
+}
+
+.pink-started .choice-card h2 {
+    color: #f7e6c4;
+    font-family: "Georgia", serif;
+    font-size: 1.4rem;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* VS */
+
+.pink-started .vs {
+    color: #f7e6c4;
+    font-family: "Georgia", serif;
+    font-size: 3.5rem;
+    font-style: italic;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+/* RESULT MESSAGE */
+
+.pink-started .round-result {
+    color: #f7e6c4;
+    font-family: "Georgia", serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ARTIST BUTTONS (Rock / Paper / Scissors buttons styled like Beabadoobee, Clairo, PinkPantheress) */
+
+.pink-started .btn-choice {
+    background-color: #2b1f1c;
+    color: #f7e6c4;
+    border: 2px solid #f7e6c4;
+    border-radius: 24px;
+    padding: 14px 28px;
+    font-family: "Georgia", serif;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.4);
+    transition: all 0.25s ease;
+}
+
+/* Beabadoobee inspired warm earthy tone */
+.pink-started #rockBtn {
+    background-color: #92673d;
+    border-color: #dfb969;
+}
+
+/* Clairo inspired deep dark charcoal/maroon */
+.pink-started #paperBtn {
+    background-color: #282424;
+    border-color: #f7e6c4;
+}
+
+/* PinkPantheress inspired rich burgundy / deep rose */
+.pink-started #scissorsBtn {
+    background-color: #5b2123;
+    border-color: #dfb969;
+}
+
+.pink-started .btn-choice:hover {
+    filter: brightness(1.2);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+    color: #ffffff;
+}
+
+/* WIN BANNER */
+
+.pink-started .win-banner {
+    background: rgba(39, 11, 14, 0.92);
+    border: 3px solid #dfb969;
+    border-radius: 16px;
+    color: #f7e6c4;
+    padding: 25px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+
+/* RESET BUTTON */
+
+.pink-started .btn-reset {
+    background-color: #92673d;
+    color: #f7e6c4;
+    border: 2px solid #dfb969;
+    border-radius: 20px;
+    font-family: "Georgia", serif;
+    padding: 10px 24px;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+
+.pink-started .btn-reset:hover {
+    background-color: #a67949;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* FOOTER */
+
+.pink-started .site-footer {
+    color: rgba(247, 230, 196, 0.7);
+    font-family: "Georgia", serif;
+    font-size: 0.95rem;
+    border-top: 1px dashed rgba(247, 230, 196, 0.15);
+    padding-top: 20px;
+}
 
 
+/* CLAIRO NOW  */
+
+body.clairo-started {
+    background-color: #2f2c16;
+    background-image: url("clairoBackground.png"); /* Replace with your actual background filename */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #f3e6c3; /* Soft warm cream */
+    font-family: Georgia, serif;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.clairo-started .site-nav {
+    background: transparent;
+    padding: 20px;
+}
+
+.clairo-started .navbar-brand {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    font-weight: normal;
+}
+
+/* HEADER / HERO */
+
+.clairo-started .hero {
+    background: transparent;
+    border-bottom: 2px dashed rgba(243, 230, 195, 0.3);
+    padding: 35px 0 45px;
+    text-align: center;
+}
+
+.clairo-started .hero h1 {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+    font-size: 3.2rem;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.clairo-started .hero .lead {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    opacity: 0.95;
+    margin-top: 5px;
+}
+
+/* SCORE BOXES */
+
+.clairo-started .score-box {
+    background-color: rgba(58, 53, 26, 0.85);
+    border: 3px solid #dfd0a2;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.clairo-started .score-label {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+}
+
+.clairo-started .score-number {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+}
+
+/* IMAGE CARDS */
+
+.clairo-started .choice-card {
+    background-color: rgba(58, 53, 26, 0.85);
+    border: 3px solid #dfd0a2;
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
+    transition: transform 0.2s ease;
+}
+
+.clairo-started .choice-card img {
+    width: 100%;
+    max-width: none;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+
+.clairo-started .choice-card h2 {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* VS */
+
+.clairo-started .vs {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+    font-size: 3.5rem;
+    font-style: italic;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* RESULT MESSAGE */
+
+.clairo-started .round-result {
+    color: #f3e6c3;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ARTIST BUTTONS */
+
+.clairo-started .btn-choice {
+    background-color: #4a3b1e;
+    color: #f3e6c3;
+    border: 3px solid #dfd0a2;
+    border-radius: 24px;
+    padding: 14px 28px;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+    transition: all 0.25s ease;
+}
+
+/* Beabadoobee button (warm golden tan) */
+.clairo-started #rockBtn {
+    background-color: #9c7a45;
+    border-color: #f0e2be;
+}
+
+/* Clairo button (dark earthy brown/olive) */
+.clairo-started #paperBtn {
+    background-color: #4a3b1e;
+    border-color: #f0e2be;
+}
+
+/* PinkPantheress button (deep brick red) */
+.clairo-started #scissorsBtn {
+    background-color: #6d2c25;
+    border-color: #f0e2be;
+}
+
+.clairo-started .btn-choice:hover {
+    filter: brightness(1.15);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.45);
+    color: #ffffff;
+}
+
+/* WIN BANNER */
+
+.clairo-started .win-banner {
+    background: rgba(47, 44, 22, 0.92);
+    border: 3px solid #dfd0a2;
+    border-radius: 16px;
+    color: #f3e6c3;
+    padding: 25px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+/* RESET BUTTON */
+
+.clairo-started .btn-reset {
+    background-color: #9c7a45;
+    color: #f3e6c3;
+    border: 2px solid #f0e2be;
+    border-radius: 20px;
+    font-family: Georgia, serif;
+    padding: 10px 24px;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+
+.clairo-started .btn-reset:hover {
+    background-color: #b08c52;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* FOOTER */
+
+.clairo-started .site-footer {
+    color: rgba(243, 230, 195, 0.75);
+    font-family: Georgia, serif;
+    font-size: 0.95rem;
+    border-top: 1px dashed rgba(243, 230, 195, 0.2);
+    padding-top: 20px;
+}
 
 
 

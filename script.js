@@ -1,4 +1,4 @@
-let playerName = prompt("What is your name?");
+let playerName = prompt("Name please?");
 
 if (playerName === "" || playerName === null) {
     playerName = "Player";
