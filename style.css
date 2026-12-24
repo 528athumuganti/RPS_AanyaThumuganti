@@ -228,6 +228,7 @@ body.bea-started {
     height: 350px;
     object-fit: cover;
     display: block;
+    border: 2px solid red;
 }
 
 
@@ -245,12 +246,7 @@ body.bea-started {
     font-family: Georgia, serif;
 }
 
-/* .bea-started .choice-card img {
-    width: 100%;
-    max-width: 330px;
-    height: 310px;
-    object-fit: contain;
-} */
+
 
 /* VS */
 
@@ -769,9 +765,3 @@ body.clairo-started {
     border-top: 1px dashed rgba(243, 230, 195, 0.2);
     padding-top: 20px;
 }
-
-
-
-
-
-

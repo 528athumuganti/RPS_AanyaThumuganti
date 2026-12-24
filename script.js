@@ -136,11 +136,6 @@ document.getElementById("resetBtn").addEventListener("click", function() {
 });
 
 
-
-
-
-
-
 // END OF SUPER IMPORTANT FUNCTION
 }
 
